@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Rainbow Six Siege",
+    "publisher": "Ubisoft",
+    "price": "15",
+    "recentlyUpdated": "true",
+    "category": "FPS",
+    "image": "rs6.jpg"
+  },
+  {
+    "name": "Minecraft",
+    "publisher": "Mojang",
+    "price": "20",
+    "recentlyUpdated": "true",
+    "category": "Survival",
+    "image": "minecraft.jpg"
+  },
+  {
+    "name": "Phasmophobia",
+    "publisher": "Kinetic Games",
+    "price": "20",
+    "recentlyUpdated": "false",
+    "category": "Horror",
+    "image": "phasmophobia.jpg"
+  },
+  {
+    "name": "Doom",
+    "publisher": "Midway Games",
+    "price": "20",
+    "recentlyUpdated": "false",
+    "category": "FPS",
+    "image": "doom.jpg"
+  },
+  {
+    "name": "Forza Horizon 5",
+    "publisher": "Xbox Game Studios",
+    "price": "60",
+    "recentlyUpdated": "true",
+    "category": "Racing",
+    "image": "fzh5.jpg"
+  },
+  {
+    "name": "Elder Scrolls Online",
+    "publisher": "Bethesda Softworks",
+    "price": "20",
+    "recentlyUpdated": "true",
+    "category": "Racing",
+    "image": "eso.jpg"
+  },
+  {
+    "name": "Total War: WARHAMMER III",
+    "publisher": "SEGA, Feral Interactive",
+    "price": "60",
+    "recentlyUpdated": "true",
+    "category": "Strategy",
+    "image": "twwh.jpg"
+  },
+  {
+    "name": "NBA 2K23",
+    "publisher": "2K",
+    "price": "60",
+    "recentlyUpdated": "false",
+    "category": "Sports",
+    "image": "nba2k23.jpg"
+  },
+  {
+    "name": "Cities: Skyline",
+    "publisher": "Paradox Interactive",
+    "price": "30",
+    "recentlyUpdated": "false",
+    "category": "Simulation",
+    "image": "cities.jpg"
+  },
+  {
+    "name": "Counter-Strike 2",
+    "publisher": "Valve",
+    "price": "0",
+    "recentlyUpdated": "true",
+    "category": "FPS",
+    "image": "cs2.jpg"
+  }
+]

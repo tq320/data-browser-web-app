@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" href="style.css"></link>
+	<script src="script.js"></script>
+	<title>Data Browser</title>
+</head>
+<body onload="LoadData()">
+	<div id="pageContainer">
+		<div id="collectionContainer">
+			<section>
+				<h2>Collection of Video Games</h2>
+				<ul>
+					<li>
+						<label for="name">Name:</label>
+						<input type="text" id="name" disabled>
+					</li>
+					<li>
+						<label for="publisher">Publisher:</label>
+						<input type="text" id="publisher" disabled>
+					</li>
+					<li>
+						<label for="price">Price (in USD):</label>
+						<input type="number" id="price" disabled>
+					</li>
+					<li>
+						<label for="recentlyUpdated">Recently Updated</label>
+						<input type="checkbox" id="recentlyUpdated" disabled> 
+					</li>
+					<li>
+						<label for="category">Category:</label>
+						<select id="category" disabled>
+						    <option value="FPS">First Person Shooter</option>
+						    <option value="Horror">Horror</option>
+						    <option value="Survival">Survival</option>
+						    <option value="Adventure">Adventure</option>
+						    <option value="RPG">Role-Playing Game</option>
+						    <option value="Puzzle">Puzzle</option>
+						    <option value="Simulation">Simulation</option>
+						    <option value="Sports">Sports</option>
+						    <option value="Strategy">Strategy</option>
+						    <option value="Racing">Racing</option>
+						</select>
+					</li>
+					<li>
+						<img src="" id="image">
+					</li>
+					<li>
+						<label for="imagesList">Select Image:</label>
+						<select id="imagesList" disabled>
+						</select>
+					</li>
+					<li>
+						<button type="button" id="updImg" onclick="UpdateImage()"disabled>Update Image</button>
+					</li>
+				</ul>
+				<p id="cardInfo"></p>
+				<button type="button" id="beginning" onclick="GetFirst()">|<-</button>
+				<button type="button" id="previous" onclick="GetPrevious()"><-</button>
+				<button type="button" id="next" onclick="GetNext()">-></button>
+				<button type="button" id="end" onclick="GetLast()">->|</button>			
+			</section>
+		</div>
+
+		<div id="commandsContainer">
+			<section>
+				<ul>
+					<li>
+						<p>Collection Commands:</p>
+						<button type="button" id="editBtn" onclick="Edit()">Edit</button>
+						<button type="button" id="insBtn" onclick="PostIns()">Insert</button>
+						<button type="button" id="delBtn" onclick="PostDel()">Delete</button>
+					</li>
+					<li>
+						<p>Saving Commands:</p>
+						<button type="button" id="saveBtn" onclick="Save()">Save Card Locally</button>
+						<button type="button" id="saveallBtn" onclick="SaveCard()">Save Card to Server</button>
+						<button type="button" id="saveallBtn" onclick="SaveAll()">Save Collection to Server</button>
+					</li>
+					<li>
+						<p>Misc Commands:</p>
+						<button type="button" onclick="JsonToDB()">Send JSON to Database</button>
+					</li>
+					<li>
+						<p>Upload Image to Database:</p>
+						<form id="uploadForm">
+							<ul>
+							    <li><input type="file" id="fileInput" name="fileup" accept="image/jpeg, image/png, , image/jfif" required></li>
+							    <li><button type="button" onclick="UploadImage()">Upload</button></li>
+							</ul>
+						</form>
+					</li>
+					<li>
+						<div id="uploadStatus"></div>
+						<br>
+						<p>Command Feedback:</p>
+						<textarea id="echoBox">Output from commands will display here:</textarea>
+					</li>
+				</ul>
+			</section>
+		</div>
+
+		<div id="queryContainer">
+			<section>
+				<ul>
+					<li>
+						<label for="sort">SORT BY:</label>
+						<select id="sort">
+						</select>
+						<button type="button" id="filter" onclick="UpdateQueryTable()">Filter</button>
+					</li>
+					<li>
+						<table id="queryTbl">
+						</table>
+					</li>
+				</ul>	
+			</section>
+		</div>
+	</div>
+</body>
+</html>
